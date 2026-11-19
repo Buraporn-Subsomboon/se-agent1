@@ -279,4 +279,3 @@ python -c "print(len(open('docs/RUN_BRIEF.md', encoding='utf-8').read()))"
 | 5. Three most important tests and how we know they can fail (Ch 8) | Kendall Van Beveren | “We will test profile entry, item persistence, and category filtering, then deliberately break their logic to verify that the tests catch failures.” |
 | 6. Likely change, Run Brief, cost plan (Ch 9, 4) | Maimuna | “Price and stock updates are the likely next change; we will isolate their integration and estimate se-agent costs before each planned run.” |
 
-- **AI contribution:** AI drafted six presentation talking points; team must assign speakers and revise them to reflect actual decisions and completed work.
