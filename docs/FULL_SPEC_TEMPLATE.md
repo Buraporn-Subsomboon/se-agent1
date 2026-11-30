@@ -18,17 +18,17 @@
 - **Proposed process model:** Incremental development will be used because the application can be divided into manageable components, including local wishlist management, category organization, external product retrieval, and price and stock tracking. Each increment shall have measurable acceptance criteria and corresponding tests.
 - **Proposed practices (confirm with team):** The team will use a shared task board, regular progress meetings, individual module ownership, peer review, and requirements-to-test traceability. Engineering decisions shall be reviewed by the team before being incorporated into the final project prompt.
 - **Definition of Done (proposed):**
-- [] All mandatory requirements are implemented and satisfy their acceptance criteria.
-- [] Business logic is separated from presentation code.
-- [] Application-specific tests are implemented and executed.
-- [] Core functionality is usable on desktop and mobile browser viewports.
-- [] Saved clothing information persists after reloading.
-- [] Price and stock changes are correctly detected for supported products.
-- [] External API failures are handled without losing saved information.
-- [] No PII, passwords, or credentials are collected or stored.
-- [] External data sources have been approved.
-- [] Source code, architecture, and testing instructions are documented.
-- [] Changes are reviewed by the team, and actual test results are recorded.
+- [ ] All mandatory requirements are implemented and satisfy their acceptance criteria.
+- [ ] Business logic is separated from presentation code.
+- [ ] Application-specific tests are implemented and executed.
+- [ ] Core functionality is usable on desktop and mobile browser viewports.
+- [ ] Saved clothing information persists after reloading.
+- [ ] Price and stock changes are correctly detected for supported products.
+- [ ] External API failures are handled without losing saved information.
+- [ ] No PII, passwords, or credentials are collected or stored.
+- [ ] External data sources have been approved.
+- [ ] Source code, architecture, and testing instructions are documented.
+- [ ] Changes are reviewed by the team, and actual test results are recorded.
 
 - **Sprint plan (proposed):**
 
@@ -450,23 +450,23 @@ The instructor will select and configure the AI model, estimate execution costs,
 The project prompt shall minimize redundant instructions, unnecessary dependencies, excessive output, and computationally expensive functionality.
 
 ### Cost estimation command
-***uv run python cost_estimate.py teamXX_project.md***
+***uv run python cost_estimate.py team03_project.md***
 The estimator provides Light, Typical, and Heavy execution scenarios. Actual execution costs may differ from these estimates.
 The final cost estimate will be reviewed before instructor-authorized agent execution.
 
 ### Preflight checklist
-[] Full Specification reviewed and approved.
-[] Run Brief completed and verified.
-[] External data source approved.
-[] Privacy and security concerns resolved.
-[] Course framework tests verified using uv run pytest, where required for the Full Specification assignment.
-[] Final project prompt contains all eight required sections.
-[] All four existing engineering prompts are referenced.
-[] Mandatory requirements have measurable acceptance criteria.
-[] Generated source files are requested in a flat file layout.
-[] Project prompt reviewed by all team members.
-[] Estimated execution costs reviewed through the instructor-managed process.
-[] Instructor approval obtained before paid execution.
+- [ ] Full Specification reviewed and approved.
+- [ ] Run Brief completed and verified.
+- [ ] External data source approved.
+- [ ] Privacy and security concerns resolved.
+- [ ] Course framework tests verified using uv run pytest, where required for the Full Specification assignment.
+- [ ] Final project prompt contains all eight required sections.
+- [ ] All four existing engineering prompts are referenced.
+- [ ] Mandatory requirements have measurable acceptance criteria.
+- [ ] Generated source files are requested in a flat file layout.
+- [ ] Project prompt reviewed by all team members.
+- [ ] Estimated execution costs reviewed through the instructor-managed process.
+- [ ] Instructor approval obtained before paid execution.
 
 ### AI and Individual Contributions
 AI assisted in identifying the reusable engineering prompts, organizing the proposed execution plan, and suggesting cost-control strategies.
