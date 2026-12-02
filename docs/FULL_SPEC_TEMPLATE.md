@@ -87,8 +87,9 @@ The Architect independently conducted four browser-based experiments to evaluate
 | R8 | F | The application shall retrieve variant-specific price, currency, and stock information from an approved external data source. | Must* | Refresh a supported product → display its selected variant's price, availability, currency, and last successful update time. If retrieval fails, retain previous information and display a stale-data warning. |
 | R9 | F | The application shall detect when a selected clothing variant returns to stock. | Must* | Previous availability is false and current availability is true → display an in-app restock notification. Unchanged or unknown availability shall not generate a restock notification. |
 | R10 | F | The application shall detect price decreases for the same clothing variant and currency. | Must* | Previous price is CAD 795 and current price is CAD 675.75 → display a CAD 119.25 price decrease notification. Unchanged prices or different currencies shall not generate a price decrease notification. |
-| R11 | F | Compare prices for identical clothing products across multiple retailers. | Deferred* |
-Not applicable until a reliable product-matching method is established and approved. | 
+| R11 | F | Compare prices for identical clothing products across multiple retailers. | Deferred* | Not applicable until a reliable product-matching method is established and approved. | 
+
+
 *Proposed requirements and priority changes requiring team and instructor approval. R8–R10 also require permission to use the external data provider.
 
 ### Out of scope
@@ -110,6 +111,7 @@ Not applicable until a reliable product-matching method is established and appro
 
 ### Open questions
 | Question | Proposed resolution | Status |
+|---|-----|---|
 | How will local profiles operate? | Use generated local identifiers without credentials or personal information. | Instructor approval required |
 | What external data source will be used? | Within REST API, which has been technically validated through browser experiments. | Provider permission and instructor approval required |
 | When will prices and stock be updated? | When the relevant application view opens or the user manually refreshes it, subject to usage restrictions. | Team confirmation required |
