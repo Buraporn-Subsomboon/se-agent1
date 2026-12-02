@@ -264,6 +264,7 @@ The application is limited to products supported by its approved external data p
 
 ### Architectural Decision Log
 | ID	| Decision	| Justification	Status |
+|---|-----|-----|
 | D1	| Static HTML, CSS and JavaScript	| Meets project constraints |	Pending team confirmation |
 | D2	| Browser localStorage	| Provides local data persistence |	Pending team confirmation |
 | D3	| Within API adapter |	Supported by four successful experiments	| Permission pending |
@@ -281,7 +282,8 @@ The Architect independently executed four browser-based experiments, examined th
 
 ### Modules and owners
 
-| Module | Owner | Responsibility
+| Module | Owner | Responsibility |
+|----|-----|-----|
 | login.html and login.js | Kendall Atkins | Local profile creation, selection, and entry flow without authentication or PII (R1). |
 | explore.html and explore.js | Maimuna | Product discovery, search, variant selection, price and stock display, and adding products to the wishlist (R2, R8). |
 | myclothes.html and myclothes.js | Buraporn | Display saved items, category organization, price history, stock availability, refresh controls, and in-app notifications (R2, R3, R8–R10). |
@@ -306,6 +308,7 @@ The Architect independently executed four browser-based experiments, examined th
 ### Requirement-to-test map
 
 | Requirement | Test (planned file::name) | Type | How we will check it can fail |
+|-----|-----|-----|------|
 | R1 | profile.test.js::creates_and_enters_local_profile | Unit + system | Disable profile persistence or selection logic; the test should fail. |
 | R2 | items.test.js::saves_item_and_restores_after_reload | Unit + system | Disable storage writes; saved items should fail to persist after reloading. |
 | R3 | categories.test.js::filters_items_by_category | Unit + component | Return all items regardless of category; the filtering test should fail. |
@@ -327,10 +330,11 @@ The Architect independently executed four browser-based experiments, examined th
 
 Four proof-of-concept experiments were conducted on November 30, 2026, to evaluate the feasibility of retrieving clothing price and stock information directly from a browser.
 | Test ID | Test description | Expected result | Actual result | Status |
+|-----|-----|-----|-----|-----|
 | POC-01 | Product search | Retrieve multiple clothing products from the API. | Three clothing products were returned. | Passed |
 | POC-02 | Individual product retrieval | Retrieve a specific product using its identifier. | The requested product was successfully returned. | Passed |
 | POC-03 | Product data validation |  Retrieve variant-specific prices, currency, and availability. | All required fields were available. | Passed |
-| POC-04 | Price and stock change detection | Detect a price decrease and restock using simulated historical values. | A CAD 119.25 price decrease and a restock notification were generated. | Passed| 
+| POC-04 | Price and stock change detection | Detect a price decrease and restock using simulated historical values. | A CAD 119.25 price decrease and a restock notification were generated. | Passed | 
 
 These experiments demonstrate the technical feasibility of browser-based price and stock retrieval without a custom backend or API credentials.
 
@@ -401,6 +405,7 @@ The team shall review the proposed application tests, confirm their acceptance c
 ## 8. Decisions we are least sure about
 
 | Risk or uncertainty | Current findings | Mitigation strategy |
+|----|----|----|
 | Automatic price and stock retrieval | Four proof-of-concept experiments successfully demonstrated browser-based product retrieval and change detection. |  Use the Within API through a separate provider adapter, subject to approval. |
 | External API permission | Technical accessibility has been verified, but usage permission and instructor approval remain pending. | Obtain permission before integrating the API into the application. |
 | API availability | The external API may become temporarily unavailable. | Retain previously saved information and display an appropriate warning. |
@@ -443,7 +448,8 @@ The final project will use one consolidated project prompt rather than three ind
 The instructor will select and configure the AI model, estimate execution costs, approve execution, and manage the se-agent framework.
 
 ### Cost management
-| Cost category | Management approach | 
+| Cost category | Management approach |
+|----|----|
 | Development agent execution | Estimated using the se-agent cost estimator. |
 | Application AI usage | No external AI model is required during normal application operation. |
 | External product API | Subject to approved usage terms, request limits, and applicable fees. |
